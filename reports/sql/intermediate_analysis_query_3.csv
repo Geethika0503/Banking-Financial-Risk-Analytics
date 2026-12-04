@@ -1,0 +1,5 @@
+income_category,total_loans,avg_annual_income,avg_loan_amount,avg_dti,charged_off_loans,charged_off_rate
+Low Income,3808,23943.29,4950.15,19.18,468,12.29
+Middle Income,17686,45639.19,9327.98,19.15,2206,12.47
+Upper Middle Income,17109,77191.78,15837.49,19.22,2073,12.12
+High Income,11197,143064.04,26608.12,19.07,1386,12.38

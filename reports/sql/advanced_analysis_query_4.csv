@@ -1,0 +1,8 @@
+grade,total_loans,charged_off_loans,grade_charged_off_rate,portfolio_charged_off_rate,risk_difference_pp,risk_classification
+A,8965,406,4.53,12.32,-7.79,Below Portfolio Risk
+B,14731,1058,7.18,12.32,-5.13,Below Portfolio Risk
+C,12611,1457,11.55,12.32,-0.76,Below Portfolio Risk
+D,7067,1254,17.74,12.32,5.43,Above Portfolio Risk
+E,3935,1002,25.46,12.32,13.15,Above Portfolio Risk
+F,1970,717,36.4,12.32,24.08,Above Portfolio Risk
+G,521,239,45.87,12.32,33.56,Above Portfolio Risk

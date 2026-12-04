@@ -1,0 +1,12 @@
+Metric,Value
+Original Records,50000
+Duplicate Records Removed,200
+Cleaned Records,49800
+Original Columns,24
+Final Columns,39
+New Columns Created,15
+Remaining Duplicates,0
+Remaining Missing Values,22749
+Income Values Imputed,100
+Missing Next Payment Dates,22749
+Invalid Financial Records,0

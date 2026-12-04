@@ -1,0 +1,14 @@
+Metric,Value
+Total Loan Applications,49800.0
+Total Unique Customers,30135.0
+Total Funded Amount,752719650.0
+Total Amount Received,585541834.7
+Average Loan Amount,15114.85
+Average Interest Rate (%),11.82
+Average DTI (%),19.16
+Average Annual Income,76725.16
+Good Loans,43667.0
+Bad Loans,6133.0
+Good Loan Percentage,87.68
+Bad Loan Percentage,12.32
+Payment-to-Funded Ratio (%),77.79

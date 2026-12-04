@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+*.pyc
+*.db
+data/processed/
+powerbi/banking_financial_dashboard.pbix
+excel/banking_financial_report.xlsx
+~$*

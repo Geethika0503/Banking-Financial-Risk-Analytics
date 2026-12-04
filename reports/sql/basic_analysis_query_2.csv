@@ -1,0 +1,4 @@
+loan_status,total_loans,funded_amount,received_amount,avg_interest_rate
+Current,27051,407107625.0,239082517.96,11.37
+Fully Paid,16616,253242675.0,303360883.8,11.36
+Charged Off,6133,92369350.0,43098432.94,15.07

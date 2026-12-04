@@ -1,0 +1,8 @@
+purpose,total_loans,charged_off_loans,charged_off_rate,funded_amount
+small_business,1510,201,13.31,23292650.0
+debt_consolidation,23981,3000,12.51,361786825.0
+credit_card,11831,1478,12.49,179467350.0
+home_improvement,4973,616,12.39,75778700.0
+major_purchase,2538,287,11.31,37606300.0
+other,2908,327,11.24,43083400.0
+medical,2059,224,10.88,31704425.0
